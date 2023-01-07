@@ -1,6 +1,6 @@
 # Sequences
 
-$\{a_n\}^\infty_{n=1}=\{a_n\}=a_1,a_2,a_3,...,a_n$
+$\\{a_n\\}^\infty_{n=1}=\\{a_n\\}=a_1,a_2,a_3,...,a_n$
 
 Sequences can be defined by:
   * Explicit formula, e.g. $a_n=2^n$
@@ -51,3 +51,11 @@ $$
 -{1 \over n^2} \to 0, {1 \over n^2}  \to 0, \therefore {\cos{n} \over n^2} \to 0
 \end{gather}
 $$
+
+## Bounded Sequences
+
+A sequence $\\{a_n\\}$ is **bounded above** if there exists a real number $M$ such that $a_n \leq M$ for all positive integers $n$.
+
+A sequence $\\{a_n\\}$ is **increasing** for all $n \geq n_0$ if $a_n \leq a_{n+1}$ for all $n \geq n_0$.
+
+**Monotone Convergence Theorem**: If $\\{a_n\\}$ is a bounded sequence and there exists a positive integer $n_0$ such that $\\{a_n\\}$ is monotone (increasing or decreasing) for all $n \geq n_0$, then $\\{a_n\\}$ converges.
